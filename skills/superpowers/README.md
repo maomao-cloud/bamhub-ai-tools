@@ -1,8 +1,8 @@
 <!-- bamhub-sync-metadata:start -->
 来源: https://github.com/obra/superpowers.git
 跟踪引用: main
-已接受提交: 2ce8aa15d05bd57213e6f746f953aafb7ded7a8b
-上次成功同步: 2026-10-23T06:30:13.638Z
+已接受提交: 522986dabe61efd8bee711a6ffe30df679cf6195
+上次成功同步: 2026-12-12T08:01:16.280Z
 <!-- bamhub-sync-metadata:end -->
 <!-- bamhub-sync-content:start -->
 

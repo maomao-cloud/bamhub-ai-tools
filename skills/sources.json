@@ -4,8 +4,8 @@
     "superpowers": {
       "repository": "https://github.com/obra/superpowers.git",
       "ref": "main",
-      "acceptedCommit": "2ce8aa15d05bd57213e6f746f953aafb7ded7a8b",
-      "acceptedAt": "2026-10-23T06:30:13.638Z",
+      "acceptedCommit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "acceptedAt": "2026-12-12T08:01:16.280Z",
       "roots": [
         {
           "upstream": "skills",
@@ -16,8 +16,8 @@
     "caveman": {
       "repository": "https://github.com/JuliusBrussee/caveman.git",
       "ref": "main",
-      "acceptedCommit": "b4531dfc05a3ef0ba93b57e8bfa5f48564a4b4d6",
-      "acceptedAt": "2026-10-23T06:30:06.440Z",
+      "acceptedCommit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "acceptedAt": "2026-12-12T08:01:14.303Z",
       "roots": [
         {
           "upstream": "skills",
@@ -28,8 +28,8 @@
     "darwin": {
       "repository": "https://github.com/alchaincyf/darwin-skill.git",
       "ref": "master",
-      "acceptedCommit": "8a8b66258e3c45d6ae4aea39719468c6428fcb0a",
-      "acceptedAt": "2026-10-23T06:50:34.921Z",
+      "acceptedCommit": "92669bde044441ad025b7ea223ae5523b84642b9",
+      "acceptedAt": "2026-12-12T08:01:15.360Z",
       "metadataFile": ".bamhub-sync.md",
       "roots": [
         {
@@ -41,8 +41,8 @@
     "addyosmani-agent-skills": {
       "repository": "https://github.com/addyosmani/agent-skills.git",
       "ref": "main",
-      "acceptedCommit": "aeac41d4d005999432bb7312f7ff06383a91d59d",
-      "acceptedAt": "2026-10-23T06:29:55.364Z",
+      "acceptedCommit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "acceptedAt": "2026-12-12T08:01:11.868Z",
       "metadataFile": ".bamhub-sync.md",
       "roots": [
         {
